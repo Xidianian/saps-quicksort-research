@@ -6,10 +6,6 @@
       "name": "Ali, Hussain",
       "affiliation": "School of Electronic Engineering, Xidian University"
     },
-    {
-      "name": "Zhu Hao",
-      "affiliation": "School of Artificial Intelligence, Xidian University"
-    }
   ],
   "description": "Source code, archived operation counts and native runtime observations, input manifests, analysis scripts, and reproducibility instructions for SAPS. Conditional internal verification only; external replication pending. Draft metadata for author approval.",
   "keywords": [
