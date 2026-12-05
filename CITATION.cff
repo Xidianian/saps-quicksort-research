@@ -1,18 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this research artifact, please cite it. Metadata is provisional pending author approval."
+message: "If you use this research artifact, please cite it."
 title: "When Does Adaptivity Pay Off? An Empirical Investigation of Information Acquisition, Decision Regret, and Risk-Aware Policies in Quicksort"
 type: software
 version: "0.9.0-review"
 authors:
   - family-names: Ali
     given-names: Hussain
-    affiliation: "School of Electronic Engineering, Xidian University"
-  - family-names: Zhu
-    given-names: Hao
-    affiliation: "School of Artificial Intelligence, Xidian University"
+    affiliation: "School of Electronic Engineering, Xidian University, Xi'an, China"
+repository-code: "https://github.com/Xidianian/saps-quicksort-research"
 keywords:
   - Quicksort
-  - adaptive sorting
-  - decision regret
-  - experimental algorithmics
-  - reproducibility
+  - Adaptive sorting
+  - Information acquisition
+  - Decision regret
+  - Risk-aware partition selection
+  - Experimental algorithmics
+  - Computational reproducibility
