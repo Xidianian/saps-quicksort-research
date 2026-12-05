@@ -1,13 +1,57 @@
-# Release gates
-- [x] Verify original master archive CRC and 609 inventoried checksums.
-- [x] Scan 25 original ZIP packages; full private consolidated archive has 1,044 CRC-verified entries.
-- [x] Retain frozen Python/C++ sources, archived measurements and generators in candidate.
-- [x] Independently recalculate selected primary, ablation, scalability, extended and diagnostic statistics from candidate.
-- [x] Compile and smoke-test counted/release implementations on six small arrays × four algorithms.
-- [x] Verify original figure inventory hashes; test individual numerical figure-generation scripts.
-- [ ] Complete combined figure regeneration wrapper end-to-end on local hardware.
-- [ ] Human review of all source origins, licenses, authorship/contributions, manuscript, private information in retained logs and redistribution rights.
-- [ ] Complete independent hardware reproduction and literature checks as documented in Steps 17 and 22.
-- [ ] Author approval of repository name, author metadata, release license and publication timing.
-- [ ] Create repository and private draft deposit; reserve actual DOI if desired.
-- [ ] Verify final uploaded files and publish only after approval.
+# Research Artifact Release Checklist
+
+## Completed Computational Verification
+
+- [x] Original master archive integrity verification.
+- [x] Original research ZIP package verification.
+- [x] Frozen Python and C++ implementations retained.
+- [x] Experimental observations and workload generators retained.
+- [x] Byte-for-byte verification of 671 archived research files.
+- [x] Release SHA-256 checksum verification.
+- [x] Verification of 13 frozen source and protocol checksums.
+- [x] Verification of 14 archived scientific figure checksums.
+- [x] Local statistical reproduction of principal results.
+- [x] Verification of all 11 ablation variants.
+- [x] Four-size scalability statistics reproduced.
+- [x] Extended workload and diagnostic statistics reproduced.
+- [x] Native C++ compilation completed with documented warnings.
+- [x] Counted implementation: 24 correctness tests passed.
+- [x] Release implementation: 24 correctness tests passed.
+- [x] Python 3.13.5 environment configured.
+- [x] Complete figure-generation wrapper executed successfully.
+- [x] Figure inventory verified: 14 PNG and 14 SVG files.
+- [x] Post-regeneration archive integrity verified.
+- [x] Local computational verification report prepared.
+
+## Repository and Publication Preparation
+
+- [x] GitHub repository created.
+- [x] Research artifact uploaded to private repository.
+- [x] Author and citation metadata updated.
+- [x] MIT and CC BY 4.0 licensing documents prepared.
+- [x] Third-party attribution documented.
+- [x] README and installation instructions updated.
+- [x] Changelog prepared.
+- [x] Zenodo draft deposit created.
+- [x] Zenodo DOI reserved: 10.5281/zenodo.24867984.
+
+## Final Release Requirements
+
+- [ ] Confirm authorship, copyright ownership, institutional requirements, and third-party redistribution permissions.
+- [ ] Review retained records for private information.
+- [ ] Verify final manuscript figures against numerical sources.
+- [ ] Review documented compiler warnings.
+- [ ] Complete outstanding literature and independent benchmark replication requirements.
+- [ ] Approve release version 1.0.0.
+- [ ] Regenerate and verify final release checksums.
+- [ ] Verify a clean copy of the final repository.
+- [ ] Make the GitHub repository public.
+- [ ] Upload the final release archive to Zenodo.
+- [ ] Publish the Zenodo record and verify DOI registration.
+- [ ] Finalize the manuscript Data and Code Availability statement.
+
+## Verification Scope
+
+The completed tests establish archived file integrity, selected statistical reproducibility, native compilation, limited algorithm correctness, and successful execution of the figure-generation workflow.
+
+Full independent benchmark replication remains outstanding. Public release requires completion or documented resolution of the remaining release requirements.
