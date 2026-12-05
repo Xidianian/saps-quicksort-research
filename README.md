@@ -1,51 +1,148 @@
 # SAPS Quicksort Research Artifact
 
-**Hussain Ali** — School of Electronic Engineering, Xidian University, Xi’an, China.
+## Research Title
 
-Research artifact for the accompanying manuscript. Author information follows the current manuscript; release approval remains pending.
+**When Does Adaptivity Pay Off? An Empirical Investigation of Information Acquisition, Decision Regret, and Risk-Aware Policies in Quicksort**
 
-Version 0.9.0-review. Do not publish until release gates in RELEASE_CHECKLIST.md pass. This package supports the paper *When Does Adaptivity Pay Off? An Empirical Investigation of Information Acquisition, Decision Regret, and Risk-Aware Policies in Quicksort*. Author metadata follows the manuscript, pending author approval. No public repository or DOI exists yet.
+## Author
 
-## Evidence and layout
-The step directories preserve original archived relative paths and bytes. `saps_step09/frozen/` holds frozen Python implementations and policy files; `saps_step18/native18.cpp` holds the native port. Original benchmark inputs and results reside in `saps_step10_core`, `saps_step11`, and `saps_step12`. Step 19 has native 10K records; `saps_step20_complete` includes all four sizes; Step 21 contains 182 workload cases, including the real-derived NPZ arrays and adversary diagnostics; Step 22 contains six-session diagnostics and 14 archived PNG/SVG figure pairs, tables, and the claims matrix. Steps 04–08 retain development evidence. Early stages 01–03 are retrospective records; see `provenance/original_EARLY_STAGES_RETROSPECTIVE.md`. Step 23 author-review manuscript and supplement belong in the separate private manuscript package. Historical source archive SHA-256 digests, source paths, selected-file digests, and exclusions appear in `provenance/`. The full original private master remains unchanged. No research activity dates were reassigned.
+**Hussain Ali**
 
-## Installation
-Linux x86-64 with Python 3.13.5, GCC 14.2.0 (C++17), Boost.Sort headers (original Boost 1.83), and GNU coreutils/taskset. The current verification environment uses the recorded Python dependencies; equivalent environments require fresh verification. Install system compiler and Boost development headers using your Linux distribution package manager. Create and activate a virtual environment, then:
+School of Electronic Engineering, Xidian University, Xi'an, China.
 
-```sh
+## Overview
+
+This repository provides the computational research artifact for an empirical investigation of adaptive partition selection in Quicksort. The research examines information acquisition, decision regret, risk-aware policies, computational efficiency, and the trade-offs between comparison counts, data movement, and native execution time.
+
+The repository contains frozen algorithm implementations, experimental protocols, input generators, benchmark datasets, raw experimental observations, statistical analysis scripts, verification procedures, and scientific figures.
+
+## Repository Structure
+
+| Directory | Description |
+|---|---|
+| saps_step04–08 | Algorithm development and preliminary experiments |
+| saps_step09 | Frozen algorithm implementations and policies |
+| saps_step10_core | Primary benchmark experiments |
+| saps_step11 | Ablation and sensitivity analysis |
+| saps_step12 | Static stress testing and validation |
+| saps_step13 | Original scientific figures and statistical summaries |
+| saps_step18 | C++ implementation and native verification |
+| saps_step19 | Native runtime benchmarking |
+| saps_step20_complete | Four-size scalability experiments |
+| saps_step21 | Static and real-data-derived workloads |
+| saps_step22 | Statistical verification and repeated-session diagnostics |
+| scripts | Artifact verification and reproduction scripts |
+| provenance | Research provenance and archived file information |
+
+## System Requirements
+
+The original native experiments used the following computational environment:
+
+- Linux x86-64
+- Python 3.13.5
+- GCC 14.2.0
+- C++17
+- Boost.Sort 1.83
+- GNU coreutils and taskset
+
+Python dependencies appear in requirements.txt. Alternative computing environments require fresh verification.
+
+## Installation and Verification
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Xidianian/saps-quicksort-research.git
+cd saps-quicksort-research
+```
+
+Create a Python virtual environment and install dependencies:
+
+```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
+```
+
+Verify artifact integrity:
+
+```bash
 python scripts/verify_artifact.py
+```
+
+Reproduce principal statistical results:
+
+```bash
 python scripts/reproduce_statistics.py
+```
+
+Compile and test the native implementations:
+
+```bash
 bash scripts/build_native.sh
 python scripts/smoke_native.py
 ```
 
-The verification scripts read archived data; build products go into `_build/`. They do not replace raw records. The new statistical audit checks principal estimates and intervals; it does not replicate every statistic, full original execution or independent hardware measurement. The archived Step 22 full audit reports more extensive checks. Rebuild hashes differ from archived binary hashes when the environment changes.
+## Figure Reproduction
 
-## Reproduce figures and numerical summaries
+Execute:
 
-```sh
+```bash
 bash scripts/regenerate_figures.sh ../SAPS_regenerated_figures
 ```
 
-Use a new output directory. The wrapper runs the archived Step 13, 19, 20 and 21 scripts and a standalone extraction of the Step 22 diagnostic plotting routine. All constituent scripts passed individually; the combined wrapper reached the execution time limit in Step 24, so its full end-to-end exit status remains unverified. New output may differ in file bytes due to renderer versions. Original 14 figure pairs remain unchanged.
+Use a separate output directory to preserve the original research records.
 
-## Fresh experiments (separate working copy only)
-1. Follow the per-step README/protocol, build fresh executables, retain compiler/environment hashes, and verify Python–C++ equivalence before timing. For the original 930 comparisons, run `python saps_step22/replay22.py` in a copy; its output replaces the replay CSV in that copy only. For Step 18, run the original build/verification commands from its directory. Some archival verification scripts check original binary hashes or require the original ZIPs, including the private master; obtain those through the authorized private record and preserve the original layouts. The source-only candidate intentionally omits original binaries and full private archives, so these legacy archive-level checks are not turnkey with this release alone. Use `scripts/verify_artifact.py` for release checks instead.
-2. Step 19 `reproduce.sh` retains the original schedule. The stored input text is included. CPU 0 must be available or document a prospective affinity amendment; do not silently edit archived records. New measured times differ from archived ones.
-3. For Step 20, regenerate million-element arrays using `regenerate20E.py` (approximately 1 GB space) in a copy; compare fingerprints. Original checkpoint runner expects archived executable checksums. Use the private original binary records on a compatible host or document a separate rebuilt-binary replication protocol with renewed equivalence tests. The source-only build is not a substitute for original executable identity. See `saps_step20_complete/README.md`.
-4. Step 21 runner expects `adversary21`, `timing20`, and `counted20` in its folder. Rebuild from the retained sources and verify; the NPZ inputs and original schedule are retained. Step 22 runner expects `diagnostic22` in its folder. Copy fresh executables into a disposable replication workspace before launching. Do not overwrite archived timing or count files. Full timing benchmarks and all legacy validation workflows have not been rerun in Step 24.
+The individual figure-generation scripts passed internal computational checks. Complete end-to-end execution of the combined wrapper requires further confirmation. Execution times and regenerated file hashes depend on the computational environment and software versions.
 
-## Principal results reproduced in Step 24
-- Original family-weighted mean comparison saving: +0.027847%, seed-block 95% CI [-0.038787%, +0.086419%].
-- Joint four-size runtime saving: -25.605227%, 95% CI [-25.987044%, -25.266891%].
-- Static and real-derived means: -26.986745%, -12.635004% respectively (real-derived descriptive only).
-- Forced-reference diagnostic: -20.736216%, not a pure feedback-cost estimate.
-- Main/diagnostic Phase II timed observations: 42,800; repetitions are not independent workload samples.
+## Experimental Reproduction
 
-These results are conditional on selected workloads, virtualized timing environment, and statistical assumptions. No universal superiority, causal size effect, or external replication claim is made. Review Step 22 Acceptance_Report.md and Claims_Matrix.csv.
+Follow the protocols and README files within the respective experimental directories.
 
-## Licensing and release
-Read LICENSE_STATUS.md and THIRD_PARTY_NOTICES.md. No new license granted. The metadata draft is not a valid deposit submission until required rights, author names (including correct family/given-name order), visibility, and release version receive approval. Read RELEASE_CHECKLIST.md and UPLOAD_GUIDE.md. Nothing has been uploaded or published.
+Fresh benchmark execution requires a separate working copy, compatible compiler dependencies, regenerated inputs where necessary, and renewed implementation-equivalence checks.
+
+Some historical verification procedures require original executable hashes or private archival records excluded from this repository. The release verification scripts provide the primary checks for the distributed source-only artifact.
+
+Do not overwrite the archived experimental measurements.
+
+## Principal Experimental Results
+
+| Evaluation | Result |
+|---|---:|
+| Family-weighted comparison savings | +0.027847% |
+| Comparison savings, seed-block 95% CI | −0.038787% to +0.086419% |
+| Four-size runtime savings | −25.605227% |
+| Expanded static workload runtime savings | −26.986745% |
+| Real-data-derived runtime savings | −12.635004% |
+| Forced-reference timing diagnostic | −20.736216% |
+| Phase II timed observations | 42,800 |
+
+Negative runtime savings favor the Bentley–McIlroy reference implementation.
+
+## Reproducibility and Limitations
+
+The repository preserves archived experimental observations, frozen implementations, statistical verification procedures, and research provenance.
+
+The reported results depend on the selected workloads, computational environment, and experimental assumptions. Timing repetitions do not represent independent workload samples. The timing-overhead diagnostics do not establish isolated causal component costs.
+
+Internal computational verification supports the reported results. Independent external replication and complete clean-environment reproduction remain outstanding.
+
+## Citation
+
+Please refer to CITATION.cff for citation information.
+
+## Licensing
+
+Original author-owned software follows the MIT License.
+
+Original author-owned research data, figures, and documentation follow the Creative Commons Attribution 4.0 International License.
+
+Third-party materials retain their respective original licensing terms. See LICENSE, LICENSE-DATA.md, LICENSE_STATUS.md, and THIRD_PARTY_NOTICES.md.
+
+## Repository and Release Status
+
+Repository: https://github.com/Xidianian/saps-quicksort-research
+
+Current version: 0.9.0-review
+
+Public release and permanent DOI registration remain subject to completion of the outstanding release requirements.
