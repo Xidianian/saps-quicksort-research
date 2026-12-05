@@ -1,0 +1,7 @@
+{
+  "calibration_gain_min": 1.0,
+  "development_gain_min": 1.0,
+  "max_family_loss": 5.0,
+  "require_active": true,
+  "objective": "equal family-size mean paired comparison savings"
+}

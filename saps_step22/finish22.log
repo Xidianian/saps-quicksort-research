@@ -1,0 +1,53 @@
+{
+  "additional_archive_checks": {
+    "SAPS_step18_native_verification.zip": 29,
+    "SAPS_step21_workloads_adversarial.zip": 38
+  },
+  "frozen_checks": 13,
+  "diagnostic_archive_count_matches": 48,
+  "break_even": {
+    "aggregate": 29.436291390728478,
+    "family": 59.165164777203316
+  },
+  "tail": [
+    {
+      "dataset": "primary",
+      "n": 186,
+      "losses": 34,
+      "above1": 6,
+      "above5": 1,
+      "worst": 7.444606145079624
+    },
+    {
+      "dataset": "ablation",
+      "n": 66,
+      "losses": 7,
+      "above1": 2,
+      "above5": 0,
+      "worst": 1.4331459793537338
+    }
+  ],
+  "loo_joint_range": [
+    -25.657569461790374,
+    -25.491109885767983
+  ],
+  "diagnostic_all_means": {
+    "session": 3.5,
+    "pairs": 24.0,
+    "switch_rows": 2.0,
+    "v4_vs_BM": -26.98271856942333,
+    "forced_vs_BM": -20.736216408686982,
+    "diagnostic_vs_v4": 3.33971506507198,
+    "unforced_vs_forced": -1.0300140636136683
+  },
+  "diagnostic_clean_means": {
+    "session": 3.5,
+    "pairs": 24.0,
+    "switch_rows": 0.0,
+    "v4_vs_BM": -26.97234292177743,
+    "forced_vs_BM": -20.74059474741677,
+    "diagnostic_vs_v4": 3.391629404838634,
+    "unforced_vs_forced": -0.9696103909555783
+  },
+  "figure_count": 14
+}

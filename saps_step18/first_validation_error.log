@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/mnt/data/saps_step18/verify18.py", line 70, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/saps_step18/verify18.py", line 48, in main
+    out,counts,trace=oracle(a,alg);assert out==sorted(a);native,nt=c.run(a,alg,trace=1);assert native[:7]==counts[:7],(x,alg,native,counts);assert nt==trace,(x,alg,'trace mismatch');z=archived[x['root'],name];assert tuple(int(z[k]) for k in ['comparisons','writes','swaps','sample_writes','partitions','fallback'])==native[:6];assert int(z['changes'] or 0)==native[6];
+                                                                                                                                                                                                                                                                                                                                              ~~~^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '0.0'

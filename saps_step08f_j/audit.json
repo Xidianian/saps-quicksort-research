@@ -1,0 +1,43 @@
+{
+  "active": "feedback_512_0.02",
+  "calibration": {
+    "gain": -0.05434088548402933,
+    "families": {
+      "random": 0.0,
+      "sorted": 0.0,
+      "reversed": 0.0,
+      "nearly_sorted": 0.0,
+      "organ_pipe": 0.0,
+      "sawtooth": 0.0,
+      "sqrt_dup": 0.018572792909260505,
+      "all_equal": 0.0,
+      "alternating": 0.0,
+      "zipf": 0.5190239574852845,
+      "runs": 0.0,
+      "mixed": -1.189687376202897
+    },
+    "n": 36,
+    "changed": 16,
+    "wins": 4,
+    "ties": 29,
+    "losses": 3
+  },
+  "development": {
+    "gain": 0.2240116226775973,
+    "n": 24,
+    "changed": 16,
+    "wins": 4,
+    "ties": 18,
+    "losses": 2,
+    "families": {
+      "mixed": 1.069794343284583,
+      "nearly_sorted": 0.0,
+      "random": 0.0,
+      "runs": 0.0,
+      "sqrt_dup": -0.01831023963282663,
+      "zipf": 0.2925856324138276
+    }
+  },
+  "forced_budget_checks": 120,
+  "integrity": "pass"
+}

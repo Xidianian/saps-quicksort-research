@@ -1,0 +1,13 @@
+{
+  "runs": 726,
+  "inputs": 66,
+  "stochastic": 60,
+  "matched_deterministic_replays": 12,
+  "training_states": 1419,
+  "checksums_verified": 13,
+  "core_sha256": "ef85114e67df63f48199a4a435ea4903ca5e0ce94e959ad06b01e805016ae42e",
+  "aggregate_break_even": 29.436291390728478,
+  "correctness_failures": 0,
+  "duplicate_runs": 0,
+  "family_weighted_crossing_50_100": 59.165164777203316
+}

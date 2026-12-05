@@ -1,0 +1,67 @@
+        algorithm       mean       se   ci95_low  ci95_high  bootstrap90_low  bootstrap90_high    t90_low   t90_high   t_lower      p_lower    t_upper      p_upper
+saps_v1_corrected -86.373328 0.270539 -86.890944 -85.858416       -86.803453        -85.938750 -86.833008 -85.913648       NaN          NaN        NaN          NaN
+      saps_v2_p23  -0.725818 0.082678  -0.889379  -0.571158        -0.864137         -0.594426  -0.866298  -0.585338       NaN          NaN        NaN          NaN
+   saps_v3_active  -0.316677 0.042509  -0.398109  -0.235165        -0.384892         -0.248044  -0.388905  -0.244449       NaN          NaN        NaN          NaN
+          saps_v4   0.027847 0.032670  -0.038787   0.086419        -0.027140          0.078150  -0.027663   0.083358 31.461323 2.878847e-24 -29.756564 1.381778e-23
+dataset          kind  n  mean_gain  losses  worst_loss  worst_seed                                                             root
+ step10     all_equal  1   0.000000       0    0.000000       20001 e4aafa02d2bf3eb1560b541a8d9fbb10433a8347899eee40376578ef0277e75d
+ step10   alternating  1   0.000000       0    0.000000       20001 f9d984e4717e3352b0ececf3d25b64bba1c768bd2df4f621576acfdf469149e2
+ step10         mixed 30   0.605763       9    1.015248       20026 00fb3bcc038cd5a2e77c34ee449db70a3c2896f93d2a36b293ad362f5e8f1091
+ step10 nearly_sorted 30   0.000000       0    0.000000       20028 02cac4b14fcc1f700b07656015b6c1db050fd84477b99b50dce6d45b360323e5
+ step10    organ_pipe  1   0.000000       0    0.000000       20001 9ccaa1c16d904e0a7c27752177fcee4db5fc24899d004e99997463d5d0f0af18
+ step10        random 30   0.000000       0    0.000000       20008 02fdbc1967a48123ee341be963370971659d03b320658aa2877ee1ccd8756599
+ step10      reversed  1   0.000000       0    0.000000       20001 1ca5fb36d5a3d4e9b006f496e1d226f39503bf96452856841d638168d4aebfa9
+ step10          runs 30   0.000000       0    0.000000       20013 0297f548e59807c33bf6278288a02e6a7438c7e92342acab61d27a0fb5d3dc87
+ step10      sawtooth  1   0.209380       0    0.000000       20001 3e61a0ab6dd466d9fe15cb46c9736f88eba3ef711ad3a443f5cdb119d0eb6232
+ step10        sorted  1   0.000000       0    0.000000       20001 a74675bfed3834ac1c3140b2d7fb7d93d90a76608cc08515a5019a1cb2075ff4
+ step10      sqrt_dup 30   0.061314      11    0.779667       20029 f2a3e42c0ef3c588c41542cdc2753a88d19749b9d17258e788a446e9ec62b34f
+ step10          zipf 30  -0.542288      14    7.444606       20028 4d38e495b9f9e10c537066c4f88679e48efed9b29512d0e5bd9f8f4319163d76
+ step11     all_equal  1   0.000000       0    0.000000       20001 e4aafa02d2bf3eb1560b541a8d9fbb10433a8347899eee40376578ef0277e75d
+ step11   alternating  1   0.000000       0    0.000000       20001 f9d984e4717e3352b0ececf3d25b64bba1c768bd2df4f621576acfdf469149e2
+ step11         mixed 10   0.417526       2    0.332520       23004 465b2554b7ede43fd38a9d5d2217ad5a92cb47bcb4fe2471d22ea1cd8fd91c21
+ step11 nearly_sorted 10   0.000000       0    0.000000       23007 015dec7ee0996379088e815e2d12a649286993f0ab1f04d1c2951bff4739de46
+ step11    organ_pipe  1   0.000000       0    0.000000       20001 9ccaa1c16d904e0a7c27752177fcee4db5fc24899d004e99997463d5d0f0af18
+ step11        random 10   0.000000       0    0.000000       23003 116bc8f1ca00f8e7d645a7118b06e68aea54a0056e083b41b51df29595d04c61
+ step11      reversed  1   0.000000       0    0.000000       20001 1ca5fb36d5a3d4e9b006f496e1d226f39503bf96452856841d638168d4aebfa9
+ step11          runs 10   0.000000       0    0.000000       23001 3464e8778ce0a349c782c6294a5f58fbc83b5a5ea1c1ffd0f6bd75752e818727
+ step11      sawtooth  1   0.209380       0    0.000000       20001 3e61a0ab6dd466d9fe15cb46c9736f88eba3ef711ad3a443f5cdb119d0eb6232
+ step11        sorted  1   0.000000       0    0.000000       20001 a74675bfed3834ac1c3140b2d7fb7d93d90a76608cc08515a5019a1cb2075ff4
+ step11      sqrt_dup 10   0.214043       2    0.227805       23007 67c281072afc17e753fcd61dd4499cb4835a40d0355e75d99067587ae216e256
+ step11          zipf 10   0.564369       3    1.433146       23006 1cad00e0540049eb1615f6fc47d7338540df525c456df05376416a23ff0a5da0
+step10 worst dataset                                                             root kind  seed      gain  deterioration
+ step10 4d38e495b9f9e10c537066c4f88679e48efed9b29512d0e5bd9f8f4319163d76 zipf 20028 -7.444606       7.444606
+ step10 22ba727a19bb2f0d17d4d7ecc311257388eb1887986713563675e0e4ef22aaf6 zipf 20012 -4.444110       4.444110
+ step10 fe8a8203eb02fe22a21fe88cb4a3cc63c7b86700f6546e4129e9c1dce6e2d520 zipf 20002 -2.900733       2.900733
+ step10 f7881e6085fbcace19822c77c1252324c13e68e20f93e3349ab6501a6472dea6 zipf 20011 -1.788165       1.788165
+ step10 0c5ddd4ebd3257795e9f2fa9bb55c3a812c7927edbf6321a6f70751544a7405a zipf 20026 -1.461879       1.461879 q95 loss 0.8816584203193645 losses 34 loss>1 6 loss>5 1
+step11 worst dataset                                                             root     kind  seed      gain  deterioration
+ step11 1cad00e0540049eb1615f6fc47d7338540df525c456df05376416a23ff0a5da0     zipf 23006 -1.433146       1.433146
+ step11 2a8910dc9ad2c3204a3b87e296e56c9796b0e18e28462e05335abb0e74459699     zipf 23002 -1.168804       1.168804
+ step11 043967e0f1bd35dbc85af3eddd0415a340e51c4329ca70083d2b2626d1bb2c34     zipf 23008 -0.745259       0.745259
+ step11 465b2554b7ede43fd38a9d5d2217ad5a92cb47bcb4fe2471d22ea1cd8fd91c21    mixed 23004 -0.332520       0.332520
+ step11 67c281072afc17e753fcd61dd4499cb4835a40d0355e75d99067587ae216e256 sqrt_dup 23007 -0.227805       0.227805 q95 loss 0.3063412217002681 losses 7 loss>1 2 loss>5 0
+    n            kind  mean_gain  min_gain  max_gain      e  c_min  c_max  actions  fallback  max_depth
+ 1000 biased_distinct   0.000000  0.000000  0.000000 0.0010 1.0010 1.0010        0         0         10
+ 1000  high_alternate   0.227757 -5.675643  4.244186 0.2500 1.0000 1.0000       10         0          9
+ 1000    high_shuffle   0.394068 -5.032641  3.470615 0.2500 1.0000 1.0010       10         0          8
+ 1000   low_alternate   0.000000  0.000000  0.000000 0.0500 1.0000 1.0000        0         0          9
+ 1000     low_shuffle   0.000000  0.000000  0.000000 0.0500 1.0000 1.0010        0         0          8
+ 1000   mid_alternate   0.959647 -0.266325  1.913241 0.0800 1.0010 1.0010       10         0          8
+ 1000     mid_shuffle   0.337381 -1.745218  1.922345 0.0800 1.0000 1.0010       10         0          8
+10000 biased_distinct   0.000000  0.000000  0.000000 0.0001 1.0001 1.0001        0         0         15
+10000  high_alternate  -0.682902 -1.987351  0.726706 0.2500 1.0001 1.0001       10         0         14
+10000    high_shuffle  -0.203346 -1.893041  0.864195 0.2500 1.0000 1.0001       10         0         13
+10000   low_alternate   0.000000  0.000000  0.000000 0.0500 1.0001 1.0001        0         0         14
+10000     low_shuffle   0.000000  0.000000  0.000000 0.0500 1.0000 1.0001        0         0         13
+10000   mid_alternate   0.230411 -0.893736  1.758366 0.0800 1.0001 1.0001       10         0         14
+10000     mid_shuffle   0.154217 -0.775115  1.957478 0.0800 1.0000 1.0001       10         0         16
+stress max loss                                                             root           kind  seed    n   bm   v4      gain  root_e  root_c  changes  fallback  depth  action1  action4
+8ffc23f512488d9afaa0bf50a64b57b9867c37326fc2fb023ea0601318e9494b high_alternate 24004 1000 8281 8751 -5.675643    0.25     1.0        2         0      9      0.0      2.0
+depth/fallback                  depth  fallback
+n     algorithm                 
+1000  bm            11         0
+      v4            10         0
+10000 bm            16         0
+      v4            16         0
+stress outcomes 21 30 19
+overlap 6 0

@@ -1,0 +1,44 @@
+{
+  "inputs": 186,
+  "timed": 7440,
+  "warmups": 744,
+  "counted": 372,
+  "family_weighted_saving_pct": -27.060320455717424,
+  "ci95": [
+    -28.34832403602118,
+    -25.97295444105297
+  ],
+  "pooled_mean_saving_pct": -21.05304303854678,
+  "median_paired_saving_pct": -11.306372743592163,
+  "wins": 35,
+  "ties": 0,
+  "losses": 151,
+  "worst_saving_pct": -158.03039642412804,
+  "best_saving_pct": 56.54378629003578,
+  "worst_input": {
+    "kind": "runs",
+    "seed": 30018,
+    "root": "6872ecff3502ac4d4b0d971c3951c5f1cae7d4372c61759c851c7bf959276e30"
+  },
+  "best_input": {
+    "kind": "sqrt_dup",
+    "seed": 30013,
+    "root": "6ac45df6d52a314b9e3c0855c2b0ac66d845c9106bad6cb411d02d82b9670dd5"
+  },
+  "aggregate_changes_pct": {
+    "comparisons": -0.0765429613337365,
+    "writes": 2.2601887300462975,
+    "swaps": 3.543831888152571
+  },
+  "nondefault_actions": 2484,
+  "involuntary_switches_timed": 24,
+  "timed_rows_with_switches": 19,
+  "voluntary_switches_timed": 0,
+  "cpu_migrations": 0,
+  "timer_median_ns": 21.0,
+  "timer_p99_ns": 23.0,
+  "fallbacks": {
+    "BM": 0,
+    "v4": 0
+  }
+}

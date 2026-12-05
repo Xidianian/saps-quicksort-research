@@ -1,0 +1,33 @@
+import pandas as pd,numpy as np,hashlib,zipfile,json, pathlib
+P=pathlib.Path('/mnt/data'); O=pathlib.Path(__file__).parent; A=P/'SAPS_step20_scalability_complete.zip'; Z=zipfile.ZipFile(A); prefix='saps_step20_complete/'
+def read(f):return Z.read(prefix+f)
+def csv(f):return pd.read_csv(Z.open(prefix+f))
+assert Z.testzip() is None
+checks=read('SHA256SUMS.txt').decode().splitlines();assert all(hashlib.sha256(read(l.split(maxsplit=1)[1])).hexdigest()==l.split()[0] for l in checks)
+print('checksum',len(checks)); sizes=[1000,10000,100000,1000000]; names=['BM','SAPS v4','std::sort','PDQsort']; summary=[]; variability=[]; blocks=[]; sens=[]; hashes=[]; algs=[]; fams=[]
+for n in sizes:
+ f=str(n)+'/' if n!=10000 else 'prior_'; m=csv(f+'manifest.csv'); r=csv(f+'raw.csv'); c=csv(f+'counts.csv'); assert set(m.id)==set(range(186)) and m.root.nunique()==186 and m.n.eq(n).all(); hashes+=m.root.tolist(); assert len(r)==8184 and len(c)==372 and r.correct.eq(1).all() and c.correct.eq(1).all(); assert r.ns.gt(0).all() and r.cpu_before.eq(0).all() and r.cpu_after.eq(0).all(); assert not r.duplicated(['id','rep','algorithm']).any() and not r.duplicated(['id','rep','order']).any(); assert set(r.id)==set(c.id)==set(m.id); assert set(r.rep)==set(range(-1,10)); assert set(r.algorithm)==set(range(4)); assert r.groupby(['id','rep']).size().eq(4).all(); assert r.groupby(['id','rep']).order.apply(lambda x:set(x)==set(range(4))).all(); assert not c.duplicated(['id','algorithm']).any() and set(c.algorithm)=={0,1}; assert c.groupby('id').size().eq(2).all(); assert c[['comparisons','writes','swaps','depth','fallback','changes']].ge(0).all().all() and c.writes.ge(2*c.swaps).all() and c.depth.le(2*(n.bit_length()-1)+2).all() and c.fallback.eq(0).all(); assert r[['voluntary_switches','involuntary_switches']].ge(0).all().all()
+ if n!=10000:
+  s=json.loads(read(f+'schedule.json')); expected=[(i,k,j,a) for i in s['order'] for k,row in enumerate(s['algorithms'][str(i)],-1) for j,a in enumerate(row)]; assert list(r[['id','rep','order','algorithm']].itertuples(index=False,name=None))==expected
+ else:
+  z19=zipfile.ZipFile(P/'SAPS_step19_native_runtime_benchmark.zip'); fn=next(x for x in z19.namelist() if x.endswith('/main_raw.csv'));assert z19.read(fn)==read('prior_raw.csv'); print('10K byte match Step19')
+ t=r.query('rep>=0'); assert len(t)==7440; p=t.groupby(['id','algorithm']).ns.median().unstack().join(m.set_index('id')); p['saving']=100*(1-p[1]/p[0]); assert p.groupby('kind').size().sort_values().tolist()==[1]*6+[30]*6; st=p.query('deterministic==0').pivot(index='seed',columns='kind',values='saving'); assert st.index.tolist()==list(range(30001,30031)); z=(st.sum(axis=1)+p.query('deterministic==1').saving.sum())/12; blocks.append(z.values); g=p.groupby('kind').saving.mean(); assert np.isclose(z.mean(),g.mean()); d=dict(n=n,saving=z.mean(),wins=int(p.saving.gt(0).sum()),losses=int(p.saving.lt(0).sum()),ties=int(p.saving.eq(0).sum()),switch_rows=int(t.involuntary_switches.gt(0).sum()),voluntary_rows=int(t.voluntary_switches.gt(0).sum()));
+ for k in ['comparisons','writes','swaps']:
+  w=c.pivot(index='id',columns='algorithm',values=k);d[k+'_change']=100*(w[1].sum()/w[0].sum()-1)
+ d['family_comparison_saving']=100*(1-(c.pivot(index='id',columns='algorithm',values='comparisons')[1]/c.pivot(index='id',columns='algorithm',values='comparisons')[0]).to_frame('ratio').join(m.set_index('id')).groupby('kind').ratio.mean().mean());d['changes']=int(c.query('algorithm==1').changes.sum());d['BM_depth']=int(c.query('algorithm==0').depth.max());d['v4_depth']=int(c.query('algorithm==1').depth.max()); summary.append(d)
+ for a,name in enumerate(names):
+  x=t.query('algorithm==@a'); med=x.groupby('id').ns.median(); q=x.groupby('id').ns.quantile([.25,.75]).unstack(); iqr=100*(q[.75]-q[.25])/med; variability.append(dict(n=n,algorithm=name,switch_rows=int(x.involuntary_switches.gt(0).sum()),voluntary_rows=int(x.voluntary_switches.gt(0).sum()),median_rel_iqr=iqr.median(),p95_rel_iqr=iqr.quantile(.95),max_ns=x.ns.max())); algs.append(dict(n=n,algorithm=name,median_us=med.median()/1000,mean_us=med.mean()/1000,median_ratio=(med/p[0]).median()))
+ for k,v in g.items():fams.append(dict(n=n,kind=k,saving_pct=v))
+ for rule in ['no_switch','paired_clean_round','first5','last5']:
+  if rule=='no_switch': u=t[(t.involuntary_switches==0)&(t.voluntary_switches==0)]
+  elif rule=='paired_clean_round':
+   clean=t[t.algorithm.isin([0,1])].assign(clean=lambda d:(d.involuntary_switches==0)&(d.voluntary_switches==0)).groupby(['id','rep']).clean.all(); u=t.merge(clean[clean].reset_index()[['id','rep']],on=['id','rep'])
+  elif rule=='first5':u=t[t.rep<5]
+  else:u=t[t.rep>=5]
+  w=u.groupby(['id','algorithm']).ns.median().unstack().reindex(m.id); valid=w[[0,1]].notna().all(axis=1); v=(100*(1-w[1]/w[0])).to_frame('saving').join(m.set_index('id')); count=u.groupby(['id','algorithm']).size().unstack().reindex(m.id).fillna(0); sens.append(dict(n=n,rule=rule,valid_pairs=int(valid.sum()),min_BM_reps=int(count[0].min()),min_v4_reps=int(count[1].min()),family_weighted_saving=v.groupby('kind').saving.mean().mean(),faster=int(v.saving.gt(0).sum())))
+assert len(set(hashes))==744
+b=np.array(blocks).T; idx=np.random.default_rng(32001).integers(0,30,(10000,30)); boot=b[idx].mean(axis=1); j=boot.mean(axis=1); S=pd.DataFrame(summary);S['ci_low'],S['ci_high']=np.quantile(boot,[.025,.975],axis=0); old=csv('size_summary.csv'); mapping={'saving':'family_runtime_saving'}; cols=['saving','wins','losses','ties','switch_rows','comparisons_change','writes_change','swaps_change','family_comparison_saving','changes','BM_depth','v4_depth','ci_low','ci_high'];
+for k in cols: assert np.allclose(S[k],old[mapping.get(k,k)],rtol=1e-10,atol=1e-10),k
+assert np.allclose(boot,csv('bootstrap.csv').iloc[:,:4],rtol=1e-10,atol=1e-10); assert np.allclose(j,csv('bootstrap.csv').joint_mean); olda=csv('algorithm_summary.csv'); aa=pd.DataFrame(algs); assert np.allclose(aa[['median_us','mean_us','median_ratio']],olda[['median_us','mean_us','median_ratio']]); vv=pd.DataFrame(variability);assert np.allclose(vv[['median_rel_iqr','p95_rel_iqr']],olda[['median_rel_iqr','p95_rel_iqr']]); ff=pd.DataFrame(fams);assert np.allclose(ff.saving_pct,csv('family_size_summary.csv').saving_pct)
+for name,d in [('recalculated',S),('variability',vv),('sensitivity',pd.DataFrame(sens)),('algorithm_recalculated',aa),('family_recalculated',ff)]:d.to_csv(O/(name+'.csv'),index=False)
+print(S.to_string(index=False)); print(vv.to_string(index=False));print(pd.DataFrame(sens).to_string(index=False));print('JOINT',b.mean(),np.quantile(j,[.025,.975]));print('PASS')

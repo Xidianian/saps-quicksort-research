@@ -1,0 +1,29 @@
+{
+  "fixed_action": [
+    "3",
+    "spaced",
+    "split_end"
+  ],
+  "regret": {
+    "calibration": 0.053101711938832806,
+    "validation": 0.06251215732922355,
+    "shift": 0.18164957548576718
+  },
+  "oracle_partition_counts": {
+    "calibration": {
+      "dnf": 19,
+      "hoare": 12,
+      "split_end": 40
+    },
+    "validation": {
+      "dnf": 15,
+      "split_end": 12
+    },
+    "shift": {
+      "dnf": 17,
+      "split_end": 8,
+      "hoare": 2
+    }
+  },
+  "integrity_checks": "passed"
+}

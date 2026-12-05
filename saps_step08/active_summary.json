@@ -1,0 +1,47 @@
+{
+  "active": "p23",
+  "policy": {
+    "threshold": 2048,
+    "tie_part": "split_end",
+    "ordered_part": "split_end",
+    "small": false
+  },
+  "calibration": {
+    "mean_gain": -0.7873045614447872,
+    "wins": 20,
+    "ties": 18,
+    "losses": 16,
+    "family": {
+      "all_equal": 0.020244288444030516,
+      "alternating": 1.9748257855311278,
+      "mixed": -7.327649995454577,
+      "nearly_sorted": -0.03737982599670101,
+      "organ_pipe": -0.07837706094984502,
+      "random": 0.30271597403656775,
+      "reversed": 0.0035248278985341073,
+      "runs": 0.049489288161156754,
+      "sawtooth": 0.3013303113041488,
+      "sorted": 0.003524695112329853,
+      "sqrt_dup": -1.2369893483575256,
+      "zipf": -3.4229136770666932
+    }
+  },
+  "development_check": {
+    "mean_gain": -1.9046378750621984,
+    "wins": 11,
+    "ties": 15,
+    "losses": 10,
+    "family": {
+      "mixed": -9.860687104317075,
+      "nearly_sorted": 0.003526720861672198,
+      "random": -0.3561499598356499,
+      "runs": 0.5045826287672139,
+      "sqrt_dup": -1.4747865842729801,
+      "zipf": -0.24431295157637165
+    }
+  },
+  "probes": 71,
+  "expanded": 71,
+  "forced_fallback_tests": 144,
+  "probe_tests": 64
+}

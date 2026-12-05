@@ -1,0 +1,44 @@
+{
+  "manifest_inputs": 186,
+  "prepared_input_fingerprints_verified": 186,
+  "measured_sorts": 7440,
+  "warmups": 744,
+  "instrumented_sorts": 372,
+  "correctness_failures": 0,
+  "depth_violations": 0,
+  "natural_fallbacks": 0,
+  "cpu_migrations": 0,
+  "involuntary_switch_timed_rows": 1201,
+  "counted_schedule_match": true,
+  "timing_schedule_match": true,
+  "contrasts": [
+    {
+      "size_from": 1000,
+      "size_to": 10000,
+      "difference_pp": -4.073665413729852,
+      "ci_low": -5.577505994800316,
+      "ci_high": -2.676321086132528
+    },
+    {
+      "size_from": 1000,
+      "size_to": 100000,
+      "difference_pp": -0.20920548525747656,
+      "ci_low": -1.1741438335578762,
+      "ci_high": 0.7164579597269
+    },
+    {
+      "size_from": 1000,
+      "size_to": 1000000,
+      "difference_pp": -6.191415594165128,
+      "ci_low": -6.923829595025715,
+      "ci_high": -5.486759416206248
+    },
+    {
+      "size_from": 100000,
+      "size_to": 1000000,
+      "difference_pp": -5.982210108907651,
+      "ci_low": -6.501689059771529,
+      "ci_high": -5.454083244400543
+    }
+  ]
+}

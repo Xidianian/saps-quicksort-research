@@ -1,0 +1,8 @@
+Construction,"Mean savings 1,000 (%)","Mean savings 10,000 (%)",Worst loss (%),Nondefault actions
+Biased distinct,0.0000,0.0000,0.0000,0
+5% shuffled,0.0000,0.0000,0.0000,0
+5% alternating,0.0000,0.0000,0.0000,0
+8% shuffled,+0.3374,+0.1542,1.7452,20
+8% alternating,+0.9596,+0.2304,0.8937,20
+25% shuffled,+0.3941,-0.2033,5.0326,20
+25% alternating,+0.2278,-0.6829,5.6756,20

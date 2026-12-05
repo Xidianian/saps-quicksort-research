@@ -1,0 +1,28 @@
+[
+  {
+    "script": "verify_artifact.py",
+    "returncode": 0,
+    "stdout": "PASS: 671 byte-for-byte archived files\nPASS: 13 frozen Python source/protocol checksums\nPASS: 14 archived figure PNG checksums\n",
+    "stderr": ""
+  },
+  {
+    "script": "reproduce_statistics.py",
+    "returncode": 0,
+    "stdout": "PASS original primary 0.027847408575471622 [-0.03878734  0.0864193 ]\nPASS ablation all 11 variants\nPASS runtime size 1000 -22.986655041987564\nPASS runtime size 10000 -27.060320455717424\nPASS runtime size 100000 -23.195860527245046\nPASS runtime size 1000000 -29.1780706361527\nPASS joint runtime -25.60522666527568 [-25.98704387 -25.26689057] switches 1333\nPASS extended workloads {'adaptive_replay': -25.693029653342986, 'real': -12.635003603603748, 'static': -26.98674461697089}\nPASS diagnostic sessions {'v4': -26.98271856942333, 'forced': -20.736216408686982}\nPASS: statistical smoke audit; not external replication\n",
+    "stderr": ""
+  },
+  {
+    "script": "smoke_native.py",
+    "returncode": 0,
+    "stdout": "PASS counted 24 correctness cases\nPASS release 24 correctness cases\n",
+    "stderr": ""
+  },
+  {
+    "test": "All five C++ targets",
+    "result": "Build wrapper returned 0 before combined figure regeneration timeout; counted and release smoke cases passed."
+  },
+  {
+    "test": "Plot generation",
+    "result": "Individual Step 13, 19, 20 and 21 scripts returned 0 in /tmp/saps24-test.7CHWZX. Standalone Figure 14 plotting returned 0 in /tmp/saps24_release_regenerated. Combined regeneration wrapper interrupted by execution timeout, end-to-end exit status not verified."
+  }
+]

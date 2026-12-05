@@ -1,0 +1,20 @@
+{
+  "primary": 372,
+  "traces": 142390,
+  "safety": 1768,
+  "forced_fallback": 696,
+  "cases": 221,
+  "native_baseline_primary": 372,
+  "native_baseline_safety": 442,
+  "frozen_checksums": 13,
+  "primary_fingerprints": 186,
+  "safety_trace_entries": 3624,
+  "fallback_calls": 1162,
+  "sanitizer_stderr_bytes": 0,
+  "primary_trace_entries_by_algorithm": {
+    "bm_split_end": 71209,
+    "saps_v4": 71181
+  },
+  "primary_nondefault_actions": 2479,
+  "timing_results": false
+}

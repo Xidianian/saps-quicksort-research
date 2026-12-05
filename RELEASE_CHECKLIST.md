@@ -1,0 +1,13 @@
+# Release gates
+- [x] Verify original master archive CRC and 609 inventoried checksums.
+- [x] Scan 25 original ZIP packages; full private consolidated archive has 1,044 CRC-verified entries.
+- [x] Retain frozen Python/C++ sources, archived measurements and generators in candidate.
+- [x] Independently recalculate selected primary, ablation, scalability, extended and diagnostic statistics from candidate.
+- [x] Compile and smoke-test counted/release implementations on six small arrays × four algorithms.
+- [x] Verify original figure inventory hashes; test individual numerical figure-generation scripts.
+- [ ] Complete combined figure regeneration wrapper end-to-end on local hardware.
+- [ ] Human review of all source origins, licenses, authorship/contributions, manuscript, private information in retained logs and redistribution rights.
+- [ ] Complete independent hardware reproduction and literature checks as documented in Steps 17 and 22.
+- [ ] Author approval of repository name, author metadata, release license and publication timing.
+- [ ] Create repository and private draft deposit; reserve actual DOI if desired.
+- [ ] Verify final uploaded files and publish only after approval.

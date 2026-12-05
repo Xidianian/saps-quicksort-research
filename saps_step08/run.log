@@ -1,0 +1,160 @@
+calibration 512 504
+calibration 2048 1008
+calibration 8192 1512
+selected disabled [(0.0, 'disabled'), (0.7873045614447872, 'p23'), (0.8801060998818963, 'p07'), (0.8993762424804181, 'p21')]
+development_check 512 1572
+development_check 2048 1632
+development_check 8192 1692
+{
+  "python": "3.13.5",
+  "n_runs": 1692,
+  "n_roots": 90,
+  "selected": "disabled",
+  "budget": {
+    "64-127": {
+      "n": 45,
+      "mean_gross": 39.48888888888889,
+      "mean_pilot": 40.93333333333333,
+      "positive": 0.26666666666666666
+    },
+    "128-255": {
+      "n": 133,
+      "mean_gross": 81.57142857142857,
+      "mean_pilot": 44.81954887218045,
+      "positive": 0.5263157894736842
+    },
+    "256-511": {
+      "n": 182,
+      "mean_gross": 132.33516483516485,
+      "mean_pilot": 45.065934065934066,
+      "positive": 0.6758241758241759
+    },
+    "512+": {
+      "n": 91,
+      "mean_gross": 234.13186813186815,
+      "mean_pilot": 45.604395604395606,
+      "positive": 0.8461538461538461
+    }
+  },
+  "scores": {
+    "calibration/disabled": {
+      "n": 54,
+      "mean_gain": 0.0,
+      "wins": 0,
+      "ties": 54,
+      "losses": 0,
+      "probes": 0,
+      "adapted": 0,
+      "expanded": 0,
+      "partitions": 8235
+    },
+    "calibration/bm_split_end": {
+      "n": 54,
+      "mean_gain": 0.0,
+      "wins": 0,
+      "ties": 54,
+      "losses": 0,
+      "probes": 0,
+      "adapted": 0,
+      "expanded": 0,
+      "partitions": 8235
+    },
+    "calibration/hoare_median3": {
+      "n": 54,
+      "mean_gain": -103.95192259356398,
+      "wins": 6,
+      "ties": 0,
+      "losses": 48,
+      "probes": 0,
+      "adapted": 0,
+      "expanded": 0,
+      "partitions": 12567
+    },
+    "calibration/dnf_ninther": {
+      "n": 54,
+      "mean_gain": -25.654616839304765,
+      "wins": 11,
+      "ties": 3,
+      "losses": 40,
+      "probes": 0,
+      "adapted": 0,
+      "expanded": 0,
+      "partitions": 7741
+    },
+    "development_check/selected": {
+      "n": 36,
+      "mean_gain": 0.0,
+      "wins": 0,
+      "ties": 36,
+      "losses": 0,
+      "probes": 0,
+      "adapted": 0,
+      "expanded": 0,
+      "partitions": 5130
+    },
+    "development_check/disabled": {
+      "n": 36,
+      "mean_gain": 0.0,
+      "wins": 0,
+      "ties": 36,
+      "losses": 0,
+      "probes": 0,
+      "adapted": 0,
+      "expanded": 0,
+      "partitions": 5130
+    },
+    "development_check/bm_split_end": {
+      "n": 36,
+      "mean_gain": 0.0,
+      "wins": 0,
+      "ties": 36,
+      "losses": 0,
+      "probes": 0,
+      "adapted": 0,
+      "expanded": 0,
+      "partitions": 5130
+    },
+    "development_check/hoare_median3": {
+      "n": 36,
+      "mean_gain": -49.68801653675961,
+      "wins": 0,
+      "ties": 0,
+      "losses": 36,
+      "probes": 0,
+      "adapted": 0,
+      "expanded": 0,
+      "partitions": 8601
+    },
+    "development_check/dnf_ninther": {
+      "n": 36,
+      "mean_gain": -7.020372459576133,
+      "wins": 12,
+      "ties": 0,
+      "losses": 24,
+      "probes": 0,
+      "adapted": 0,
+      "expanded": 0,
+      "partitions": 5067
+    }
+  },
+  "families": {
+    "calibration/all_equal": 0.0,
+    "calibration/alternating": 0.0,
+    "calibration/mixed": 0.0,
+    "calibration/nearly_sorted": 0.0,
+    "calibration/organ_pipe": 0.0,
+    "calibration/random": 0.0,
+    "calibration/reversed": 0.0,
+    "calibration/runs": 0.0,
+    "calibration/sawtooth": 0.0,
+    "calibration/sorted": 0.0,
+    "calibration/sqrt_dup": 0.0,
+    "calibration/zipf": 0.0,
+    "development_check/mixed": 0.0,
+    "development_check/nearly_sorted": 0.0,
+    "development_check/random": 0.0,
+    "development_check/runs": 0.0,
+    "development_check/sqrt_dup": 0.0,
+    "development_check/zipf": 0.0
+  }
+}

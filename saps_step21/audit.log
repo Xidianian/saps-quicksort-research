@@ -1,0 +1,51 @@
+                 inputs  mean_saving  median_saving  min_saving  max_saving  faster  cmp_saving  writes_saving  swaps_saving
+group                                                                                                                       
+adaptive_replay       4   -25.693030     -24.265996  -33.947367  -20.292760       0    0.000000       0.000000      0.000000
+real                 18   -12.635004     -13.333053  -33.170351    0.753763       1   -1.560911     -15.584928    -15.718291
+static              160   -26.986745     -18.044630  -72.772239   13.199907       8   -0.111016      -4.576682     -5.809317
+static bootstrap -26.98674461697089 [-28.1558204  -25.86339324]
+clean                  count       mean
+group                            
+adaptive_replay      4 -25.776859
+real                18 -12.635004
+static             160 -26.931785
+switch 7 0
+n                            1000       10000
+family                                       
+alternating_extremes     -9.471046 -14.041490
+clustered_zeros          -5.100394  -4.523117
+nested_duplicate_blocks -54.496633 -48.076504
+organ_spikes             -6.054092  -9.798404
+rotated_sorted          -33.687091 -44.206833
+sample_bias             -11.090379  -6.110538
+sawtooth_17             -38.902540 -15.243129
+sparse_inversions       -64.066571 -66.919152
+             family      n     saving  cmp_saving  writes_saving
+     digits_block_0  10000 -15.144564    3.251450     -25.726989
+     digits_block_1  10000 -16.002082    0.920245     -18.541622
+     digits_block_2  10000   0.753763   -4.760237     -37.632438
+     digits_block_3  10000 -13.283359   -5.369338     -33.875918
+     digits_block_4  10000 -14.580711   -2.516739     -31.124041
+     digits_block_5  10000 -10.583439   -0.238937       3.799421
+     digits_block_6  10000 -11.386554    0.413682     -37.119161
+     digits_block_7  10000 -13.304398    0.137927       3.011271
+     digits_block_8  10000 -13.361707    0.021352     -18.626944
+     digits_block_9  10000 -15.806665    2.142329     -23.033553
+    digits_block_10  10000  -4.526958    0.457025     -16.891253
+    digits_block_11   5008  -3.260237    0.236937      14.645472
+digits_column_major 115008  -2.814199  -19.315286     -26.843679
+   digits_row_major 115008  -7.520790   -1.175787     -12.200810
+      digits_labels   1797 -33.170351   -2.392605     -10.903303
+  digits_image_sums   1797 -15.847646    0.091589      -9.465151
+                co2   2225 -22.747497    0.000000       0.000000
+           sunspots    309 -14.842671    0.000000       0.000000
+real worst 174
+static worst 126
+coverage {0: 7408, 1: 347, 4: 331}
+coverage depths 27
+              family      n     saving  cmp_saving
+id                                                
+178  generated_for_0   1000 -33.947367         0.0
+179  generated_for_0  10000 -27.774209         0.0
+180  generated_for_1   1000 -20.292760         0.0
+181  generated_for_1  10000 -20.757783         0.0

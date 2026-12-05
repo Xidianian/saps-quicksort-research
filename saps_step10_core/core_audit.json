@@ -1,0 +1,26 @@
+{
+  "core_runs": 930,
+  "new_runs": 810,
+  "prior_core_runs": 120,
+  "unique_inputs": 186,
+  "stochastic_inputs": 180,
+  "deterministic_inputs": 6,
+  "all_ok": true,
+  "duplicate_run_keys": 0,
+  "frozen_hashes_verified": true,
+  "bootstrap_reps": 10000,
+  "bootstrap_seed": 22001,
+  "reference_mean_comparisons": 98309.31182795699,
+  "consolidated_runs": 1194,
+  "historical_fingerprint_matches": 0,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "scipy": "1.17.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "new_status_counts": {
+    "ok": 810
+  },
+  "all_recorded_status_counts": {
+    "ok": 1194
+  }
+}

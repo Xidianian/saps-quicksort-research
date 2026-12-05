@@ -1,0 +1,142 @@
+{
+  "archive": {
+    "entries": 614,
+    "inventory": 609,
+    "bad": [],
+    "nested": {
+      "project_files/SAPS_step05_reproducibility.zip": null,
+      "project_files/SAPS_step06_reproducibility.zip": null,
+      "project_files/SAPS_step07BCD_reproducibility.zip": null,
+      "project_files/SAPS_step07_reproducibility.zip": null,
+      "project_files/SAPS_step08F_J_reproducibility.zip": null,
+      "project_files/SAPS_step08K_O_reproducibility.zip": null,
+      "project_files/SAPS_step08_reproducibility.zip": null,
+      "project_files/SAPS_step09_verification.zip": null,
+      "project_files/SAPS_step10_core_complete.zip": null,
+      "project_files/SAPS_step10_partial.zip": null,
+      "project_files/SAPS_step11_ablation.zip": null,
+      "project_files/SAPS_step12_validation.zip": null,
+      "project_files/SAPS_step13_publication_package.zip": null,
+      "project_files/SAPS_step14_manuscript_package.zip": null,
+      "project_files/SAPS_step15_final_review_package.zip": null
+    },
+    "crc_failure": null
+  },
+  "frozen": {
+    "frozen/baselines.py": true,
+    "frozen/candidate_policies.json": true,
+    "frozen/experiment.py": true,
+    "frozen/instrumented_sort.py": true,
+    "frozen/native.cpp": true,
+    "frozen/original_quicksort_study.py": true,
+    "frozen/policies.json": true,
+    "frozen/refine.py": true,
+    "frozen/research.py": true,
+    "frozen/saps_v2.py": true,
+    "frozen/trees.json": true,
+    "frozen/v4_selection.json": true,
+    "BENCHMARK_PROTOCOL.md": true
+  },
+  "datasets": {
+    "primary": {
+      "rows": 930,
+      "roots": 186,
+      "duplicate_keys": 0,
+      "bad_group_sizes": 0,
+      "bad_movement": 0,
+      "bad_comparisons": 0
+    },
+    "ablation": {
+      "rows": 726,
+      "roots": 66,
+      "duplicate_keys": 0,
+      "bad_group_sizes": 0,
+      "bad_movement": 0,
+      "bad_comparisons": 0
+    },
+    "stress": {
+      "rows": 140,
+      "roots": 70,
+      "duplicate_keys": 0,
+      "bad_group_sizes": 0,
+      "bad_movement": 0,
+      "bad_comparisons": 0
+    }
+  },
+  "regenerated_hashes": {
+    "primary": {
+      "checked": 186,
+      "mismatch": 0
+    },
+    "ablation": {
+      "checked": 66,
+      "mismatch": 0
+    },
+    "stress": {
+      "checked": 70,
+      "mismatch": 0
+    }
+  },
+  "v4": {
+    "algorithm": "saps_v4",
+    "mean": 0.027847408575471622,
+    "stratified_low": -0.036389871277065236,
+    "stratified_high": 0.0836133844791111,
+    "block_low": -0.03878733893170867,
+    "block_high": 0.08641930461158437,
+    "W": 1596.5,
+    "p": 0.06957197561200151,
+    "rbc": 0.22026862026862026,
+    "wins": 57,
+    "ties": 95,
+    "losses": 34,
+    "worst_loss": 7.444606145079624,
+    "tost_low": -0.027663394420129894,
+    "tost_high": 0.08335821157107313,
+    "p_lower": 2.878846841395872e-24,
+    "p_upper": 1.3817783779880843e-23,
+    "holm": 0.06957197561200151
+  },
+  "movement": {
+    "comparisons": -0.0412894741044445,
+    "writes": 2.2504340493130215,
+    "swaps": 3.633213929179635
+  },
+  "aggregate_crossing": 29.436291390728478,
+  "family_crossing": 59.165164777203,
+  "root_counts": {
+    "shift": 12,
+    "train": 30,
+    "validation": 12,
+    "on_policy_train": 24,
+    "v4_calibration": 30,
+    "v4_development": 24,
+    "primary": 186,
+    "ablation": 66,
+    "stress": 70
+  },
+  "nonzero_overlaps": [
+    {
+      "a": "primary",
+      "b": "ablation",
+      "count": 6
+    }
+  ],
+  "training_states": {
+    "initial": 412,
+    "additional": 1007
+  },
+  "replay": {
+    "runs": 60,
+    "correct": 60,
+    "matched": 60
+  },
+  "partition_checks": 504,
+  "equation_objects": 14,
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

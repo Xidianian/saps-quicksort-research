@@ -1,0 +1,33 @@
+{
+  "pilot": {
+    "inputs": 6,
+    "fingerprints_and_generator_match": 6,
+    "rows_with_matching_schedule": 264,
+    "all_correct": true,
+    "historical_overlap": 0
+  },
+  "main": {
+    "inputs": 186,
+    "fingerprints_and_generator_match": 186,
+    "rows_with_matching_schedule": 8184,
+    "all_correct": true,
+    "historical_overlap": 6
+  },
+  "counts": {
+    "rows": 372,
+    "correct": 372
+  },
+  "diagnostics": {
+    "equal_family_comparison_saving_pct": 0.06578056571146208,
+    "zero_nondefault_actions_inputs": 95,
+    "median_runtime_savings_no_nondefault_actions_pct": -9.007733607381295,
+    "nonzero_nondefault_actions_inputs": 91,
+    "median_runtime_savings_with_nondefault_actions_pct": -12.033880927122098,
+    "relative_IQR_above_50pct_inputs": {
+      "BM": 31,
+      "SAPS v4": 44,
+      "std::sort": 34,
+      "PDQsort": 15
+    }
+  }
+}

@@ -1,0 +1,3 @@
+exhaustive complete
+boundary/random complete
+PASS 69264 {'max_depth': 12, 'partitions': 6963, 'nondefault': 174}

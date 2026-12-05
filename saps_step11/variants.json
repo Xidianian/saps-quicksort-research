@@ -1,0 +1,251 @@
+{
+  "full": [
+    {
+      "feature": 5,
+      "threshold": 0.055710306406685235,
+      "left": {
+        "action": 0
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.2396694214876033,
+        "left": {
+          "feature": 7,
+          "threshold": 1.00374531835206,
+          "left": {
+            "action": 1
+          },
+          "right": {
+            "action": 4
+          }
+        },
+        "right": {
+          "action": 4
+        }
+      }
+    },
+    128
+  ],
+  "no_feedback": [
+    {
+      "action": 0
+    },
+    128
+  ],
+  "no_equal_fraction": [
+    {
+      "action": 0
+    },
+    128
+  ],
+  "no_partition_cmp": [
+    {
+      "feature": 5,
+      "threshold": 0.055710306406685235,
+      "left": {
+        "action": 0
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.2396694214876033,
+        "left": {
+          "feature": 2,
+          "threshold": 20.5,
+          "left": {
+            "action": 1
+          },
+          "right": {
+            "action": 0
+          }
+        },
+        "right": {
+          "action": 4
+        }
+      }
+    },
+    128
+  ],
+  "no_risk": [
+    {
+      "feature": 6,
+      "threshold": 0.998046875,
+      "left": {
+        "feature": 6,
+        "threshold": 0.23168103448275862,
+        "left": {
+          "feature": 8,
+          "threshold": 1.0,
+          "left": {
+            "action": 3
+          },
+          "right": {
+            "action": 0
+          }
+        },
+        "right": {
+          "feature": 0,
+          "threshold": 7.321928094887363,
+          "left": {
+            "action": 0
+          },
+          "right": {
+            "action": 1
+          }
+        }
+      },
+      "right": {
+        "feature": 3,
+        "threshold": 0.581151832460733,
+        "left": {
+          "action": 3
+        },
+        "right": {
+          "feature": 3,
+          "threshold": 0.6573426573426573,
+          "left": {
+            "action": 1
+          },
+          "right": {
+            "action": 0
+          }
+        }
+      }
+    },
+    128
+  ],
+  "threshold64": [
+    {
+      "feature": 5,
+      "threshold": 0.055710306406685235,
+      "left": {
+        "action": 0
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.2396694214876033,
+        "left": {
+          "feature": 7,
+          "threshold": 1.00374531835206,
+          "left": {
+            "action": 1
+          },
+          "right": {
+            "action": 4
+          }
+        },
+        "right": {
+          "action": 4
+        }
+      }
+    },
+    64
+  ],
+  "threshold512": [
+    {
+      "feature": 5,
+      "threshold": 0.055710306406685235,
+      "left": {
+        "action": 0
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.2396694214876033,
+        "left": {
+          "feature": 7,
+          "threshold": 1.00374531835206,
+          "left": {
+            "action": 1
+          },
+          "right": {
+            "action": 4
+          }
+        },
+        "right": {
+          "action": 4
+        }
+      }
+    },
+    512
+  ],
+  "threshold2048": [
+    {
+      "feature": 5,
+      "threshold": 0.055710306406685235,
+      "left": {
+        "action": 0
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.2396694214876033,
+        "left": {
+          "feature": 7,
+          "threshold": 1.00374531835206,
+          "left": {
+            "action": 1
+          },
+          "right": {
+            "action": 4
+          }
+        },
+        "right": {
+          "action": 4
+        }
+      }
+    },
+    2048
+  ],
+  "pivot_only": [
+    {
+      "feature": 5,
+      "threshold": 0.055710306406685235,
+      "left": {
+        "action": 0
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.2396694214876033,
+        "left": {
+          "feature": 7,
+          "threshold": 1.00374531835206,
+          "left": {
+            "action": 0
+          },
+          "right": {
+            "action": 3
+          }
+        },
+        "right": {
+          "action": 3
+        }
+      }
+    },
+    128
+  ],
+  "partition_only": [
+    {
+      "feature": 5,
+      "threshold": 0.055710306406685235,
+      "left": {
+        "action": 0
+      },
+      "right": {
+        "feature": 5,
+        "threshold": 0.2396694214876033,
+        "left": {
+          "feature": 7,
+          "threshold": 1.00374531835206,
+          "left": {
+            "action": 1
+          },
+          "right": {
+            "action": 1
+          }
+        },
+        "right": {
+          "action": 1
+        }
+      }
+    },
+    128
+  ]
+}

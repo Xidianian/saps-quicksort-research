@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "counts": {
+    "split_end": 21324,
+    "hoare": 21321,
+    "dual": 3276,
+    "full_sort": 3402,
+    "forced_fallback": 54
+  },
+  "total": 49377,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "native_checks": 243,
+  "total_including_native": 49620,
+  "matched_cases": 243,
+  "boost": "1.83",
+  "gcc": "14.2.0"
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+_build/
+results_new/
+**/1000000/inputs/

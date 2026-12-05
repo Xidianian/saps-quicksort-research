@@ -1,0 +1,13 @@
+kind,comparison_savings,extra_writes,break_even
+all_equal,0,0,
+alternating,0,0,
+mixed,13951,50582,3.625689914701455
+nearly_sorted,0,0,
+organ_pipe,0,0,
+random,0,0,
+reversed,0,0,
+runs,0,0,
+sawtooth,163,5676,34.82208588957055
+sorted,0,0,
+sqrt_dup,1157,81544,70.47882454624028
+zipf,-7721,84442,

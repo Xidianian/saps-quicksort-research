@@ -1,0 +1,25 @@
+{
+  "joint_mean": -25.60522666527568,
+  "joint_ci": [
+    -25.98704387234628,
+    -25.26689056973525
+  ],
+  "static_ci": [
+    -28.15582040087117,
+    -25.86339324134716
+  ],
+  "diagnostic_switches": 12,
+  "diagnostic_voluntary": 0,
+  "archives": 8,
+  "sources": 20,
+  "diagnostic_means": {
+    "session": 3.5,
+    "pairs": 24.0,
+    "switch_rows": 2.0,
+    "v4_vs_BM": -26.98271856942333,
+    "forced_vs_BM": -20.736216408686982,
+    "diagnostic_vs_v4": 3.33971506507198,
+    "unforced_vs_forced": -1.0300140636136683
+  },
+  "environment": "Linux-6.18.64-x86_64-with-glibc2.41"
+}

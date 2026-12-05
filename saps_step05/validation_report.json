@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "hand_and_metadata_checks": [
+    "insertion reverse: 3 comparisons, 5 writes, 0 swaps",
+    "insertion sorted: 2 comparisons, 2 writes",
+    "Lomuto: 2 comparisons, 2 writes, 1 swap",
+    "DNF all equal: 3 comparisons, no writes",
+    "true ninther: 12 comparisons",
+    "exact median9 reverse: 36 comparisons",
+    "SAPS equal: counted pilot and pivot",
+    "self swap ignored, nonself swap counts two writes",
+    "paired input fingerprints agree",
+    "phase totals and swap/write invariant"
+  ],
+  "test_counts": {
+    "exhaustive_insertion": 3280,
+    "exhaustive_heap": 3280,
+    "exhaustive_lomuto": 21324,
+    "exhaustive_dnf": 9075,
+    "full_sort": 1890,
+    "forced_fallback": 27
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "unique_case_ids": 270,
+  "diagnostic_rows": 1890
+}

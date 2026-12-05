@@ -1,0 +1,16 @@
+{
+  "recorded_runs": 384,
+  "completed_roots": 48,
+  "planned_batch_roots": 60,
+  "pending_batch_roots": 12,
+  "ok": 384,
+  "timeouts": 0,
+  "historical_fingerprint_matches": 0,
+  "source_checksums_verified": true,
+  "sizes": {
+    "1000": 96,
+    "10000": 288,
+    "100000": 0
+  },
+  "full_protocol_complete": false
+}

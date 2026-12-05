@@ -1,0 +1,2 @@
+c42c35d8dca6edb5583747f8a005ee79045c759bf3cb82941dc5ca481537ac60  manifest.csv
+c142dea628c74e2db57dce7de0ecdef07f78bcb01d3c2565bc39b22b4567b2b8  schedule.json

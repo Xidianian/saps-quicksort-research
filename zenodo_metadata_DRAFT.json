@@ -1,0 +1,25 @@
+{
+  "title": "When Does Adaptivity Pay Off? An Empirical Investigation of Information Acquisition, Decision Regret, and Risk-Aware Policies in Quicksort: Research Artifact",
+  "version": "0.9.0-review",
+  "creators": [
+    {
+      "name": "Ali, Hussain",
+      "affiliation": "School of Electronic Engineering, Xidian University"
+    },
+    {
+      "name": "Zhu Hao",
+      "affiliation": "School of Artificial Intelligence, Xidian University"
+    }
+  ],
+  "description": "Source code, archived operation counts and native runtime observations, input manifests, analysis scripts, and reproducibility instructions for SAPS. Conditional internal verification only; external replication pending. Draft metadata for author approval.",
+  "keywords": [
+    "Quicksort",
+    "adaptive sorting",
+    "decision regret",
+    "experimental algorithmics"
+  ],
+  "resource_type": "Software; confirm at deposit",
+  "license_status": "Pending author rights approval; choose in deposit form",
+  "publication_date_status": "Use actual publication date only",
+  "doi_status": "Not reserved or issued"
+}

@@ -1,0 +1,9 @@
+scope,metric,n,spearman_rho
+all,comparisons_saving_pct,186,-0.018727982099358643
+all,writes_saving_pct,185,-0.019252730560881767
+all,swaps_saving_pct,185,0.0034577037882219407
+all,v4_changes,186,0.04841339964154981
+stochastic,comparisons_saving_pct,180,-0.0277914437522579
+stochastic,writes_saving_pct,180,-0.0075384896104945245
+stochastic,swaps_saving_pct,180,0.016407818501511132
+stochastic,v4_changes,180,0.02919695055702431

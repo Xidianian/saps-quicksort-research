@@ -1,0 +1,15 @@
+{
+  "frozen/baselines.py": "a94255a267dc4d9f65df3fe63def58f6503e16928bcfc576f7610800a001f359",
+  "frozen/candidate_policies.json": "cac25c83349b05367ddf021a0fd662f9061601d33489a32d8117b20eb5952124",
+  "frozen/experiment.py": "9dc26f940324ff210b99c69d5499521d284ff54064adb69b1fcc95b3b1fd18b1",
+  "frozen/instrumented_sort.py": "aeb2ea3ce2d407f367d63f41db65ab552f3edc94d2f20f3385a176b0017404be",
+  "frozen/native.cpp": "3a3c7f864794732034c55d72f2f3ecaebc3418513fdd109448c554a7604a3097",
+  "frozen/original_quicksort_study.py": "2e71bf1ae73d10263d67ef17acc6c6a8bb0ec9a779ea6afe7842ec06685e1d43",
+  "frozen/policies.json": "47f2036e1262d4a1dea6e4f74f5eb798bc75d90c9490dea099673503f4977d00",
+  "frozen/refine.py": "9ca4bc367a4aaf184e1731f77aad8d6a859830601508beaf3ff99f79379c27e4",
+  "frozen/research.py": "a93e372effe2c9cd2655f5bcf6fb8470189b13395d0b6b712245141d5b9889ef",
+  "frozen/saps_v2.py": "5f6a9ea37d6e4e986082563aeda802ebaa1dea4abb471f1227e92aa95b1602c7",
+  "frozen/trees.json": "d02df9811c0f4e770f95425863dc4ddd53249bb74d156b15e83eceed5c97fe38",
+  "frozen/v4_selection.json": "28ff5f456565ee070abe04f08571cf6f89cad5a3cef477bf1627cbf63cd8516f",
+  "BENCHMARK_PROTOCOL.md": "b31cc7c8a850204cdb2670de77230ad9331d536cda0c28e82eff4d6292cf479e"
+}
