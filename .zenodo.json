@@ -6,10 +6,6 @@
       "name": "Ali, Hussain",
       "affiliation": "School of Electronic Engineering, Xidian University, Xi'an, China"
     },
-    {
-      "name": "Zhu, Hao",
-      "affiliation": "School of Artificial Intelligence, Xidian University, Xi'an, China"
-    }
   ],
   "description": "Research artifact supporting an empirical investigation of information acquisition, decision regret, and risk-aware partition selection in Quicksort. The repository contains frozen Python and C++ implementations, experimental protocols, input generators, archived operation counts, native runtime measurements, statistical analysis scripts, verification procedures, and scientific figure sources. Computational verification supports the reported experimental findings. Independent external replication remains pending.",
   "upload_type": "software",
