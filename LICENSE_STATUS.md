@@ -1,2 +1,17 @@
-# Release rights: author approval required
-This is a private review candidate, not an authorized public release. No new copyright license is granted by this package. Confirm ownership and permission to distribute all original source, derived data, and figures; obtain approval from all appropriate authors and institutions. Proposed licenses for consideration: MIT for author-owned code and CC BY 4.0 for author-owned data/documentation, only after rights confirmation. Preserve third-party license terms and attribution separately. See THIRD_PARTY_NOTICES.md. Do not use a blanket license to relicense third-party materials. Legacy source provenance requires human review before release. No credentials or account access are required by the new verification scripts. Human review of included logs and historical research materials remains required.
+# Research Artifact Licensing Status
+
+**Author:** Hussain Ali
+
+**Affiliation:** School of Electronic Engineering, Xidian University, Xi'an, China.
+
+## Licensing
+
+- Original author-owned software: MIT License.
+- Original author-owned research data, scientific figures, and documentation: Creative Commons Attribution 4.0 International (CC BY 4.0).
+- Third-party software and datasets: Respective original licensing terms.
+
+The LICENSE and LICENSE-DATA.md files describe the applicable licensing conditions.
+
+Third-party attribution, dataset provenance, and dependency information appear in THIRD_PARTY_NOTICES.md.
+
+The licenses apply exclusively to materials for which the author holds the necessary rights. Public distribution remains subject to completion of the outstanding verification and release requirements.
