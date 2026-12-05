@@ -2,8 +2,6 @@
 
 **Hussain Ali** — School of Electronic Engineering, Xidian University, Xi’an, China.
 
-**Zhu Hao** — School of Artificial Intelligence, Xidian University, Xi’an, China.
-
 Research artifact for the accompanying manuscript. Author information follows the current manuscript; release approval remains pending.
 
 Version 0.9.0-review. Do not publish until release gates in RELEASE_CHECKLIST.md pass. This package supports the paper *When Does Adaptivity Pay Off? An Empirical Investigation of Information Acquisition, Decision Regret, and Risk-Aware Policies in Quicksort*. Author metadata follows the manuscript, pending author approval. No public repository or DOI exists yet.
