@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this research artifact, please cite it."
-title: "When Does Adaptivity Pay Off? An Empirical Investigation of Information Acquisition, Decision Regret, and Risk-Aware Policies in Quicksort"
+title: "When Does Adaptivity Pay Off in Quicksort?"
 type: software
 version: "1.0.0"
 authors:
